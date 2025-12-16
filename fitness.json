@@ -1,0 +1,1083 @@
+{
+    "week_plan": {
+        "title": "7-Day Workout & Nutrition Plan",
+        "days": {
+            "monday": {
+                "workout": {
+                    "type": "Chest & Triceps",
+                    "duration": "90 minutes",
+                    "exercises": [
+                        {
+                            "name": "Decline Pushup",
+                            "category": "chest",
+                            "sets": 3,
+                            "reps": "12-15",
+                            "rest": "60 seconds",
+                            "instructions": [
+                                "Position yourself in a standard push-up position, but place your feet on a bench or elevated platform.",
+                                "Your hands should be slightly wider than shoulder-width apart on the floor.",
+                                "Keep your body in a straight line from head to heels, with your core engaged.",
+                                "This is your starting position.",
+                                "Lower your chest towards the floor by bending your elbows, keeping them at about a 45-degree angle from your body.",
+                                "Descend until your chest is about an inch from the ground.",
+                                "Push yourself back to the starting position by extending your arms and contracting your chest muscles.",
+                                "Exhale as you push up.",
+                                "Repeat for the recommended amount of repetitions."
+                            ],
+                            "image": "https://drive.google.com/file/d/1RO7BY7YnV9gBCeYiWql7qyDku1D_mX_5/view?usp=drive_link"
+                        },
+                        {
+                            "name": "Dumbbell Presses",
+                            "category": "chest",
+                            "sets": 3,
+                            "reps": "12-15",
+                            "rest": "60 seconds",
+                            "instructions": [
+                                "Lie on a flat bench with a dumbbell in each hand resting on your thighs.",
+                                "Use your thighs to help raise the dumbbells up to chest level, then position them at shoulder width with palms facing forward.",
+                                "Press the dumbbells up until your arms are fully extended above your chest, but don't lock out your elbows. This is your starting position.",
+                                "Inhale and slowly lower the weights toward your chest, keeping your elbows at approximately a 45-degree angle to your body.",
+                                "Lower until the dumbbells are at chest level.",
+                                "Exhale and push the dumbbells back up to the starting position by extending your arms and contracting your chest.",
+                                "Repeat for the recommended amount of repetitions."
+                            ],
+                            "image": "https://drive.google.com/file/d/1l8qBBE3acv9qb_uEgs6cwdy4elC1FpHk/view?usp=drive_link"
+                        },
+                        {
+                            "name": "Dumbbell Flys",
+                            "category": "chest",
+                            "sets": 3,
+                            "reps": "12-15",
+                            "rest": "60 seconds",
+                            "instructions": [
+                                "Lie on a flat bench with a dumbbell in each hand, palms facing each other.",
+                                "Extend your arms above your chest with a slight bend in your elbows. This bend should remain constant throughout the movement.",
+                                "This is your starting position.",
+                                "Lower the weights in a wide arc until you feel a stretch in your chest, keeping your arms relatively straight but not locked.",
+                                "The dumbbells should be in line with your chest at the bottom of the movement.",
+                                "Exhale and return to the starting position by contracting your chest muscles and bringing the dumbbells back together in an arc motion.",
+                                "Squeeze your chest at the top of the movement.",
+                                "Repeat for the recommended amount of repetitions."
+                            ],
+                            "image": "https://drive.google.com/file/d/1B7EdgD7PSUx_-ZqnY9krdcbcqDX6aY9-/view?usp=drive_link"
+                        },
+                        {
+                            "name": "Dumbbell Pullovers",
+                            "category": "chest",
+                            "sets": 3,
+                            "reps": "12-15",
+                            "rest": "60 seconds",
+                            "instructions": [
+                                "Lie perpendicular on a flat bench, with only your upper back and shoulders in contact with the bench.",
+                                "Plant your feet firmly on the floor with your knees bent at 90 degrees.",
+                                "Hold a single dumbbell with both hands, palms pressed against the underside of one of the dumbbell plates.",
+                                "Extend your arms above your chest with a slight bend in your elbows. This is your starting position.",
+                                "While keeping your arms relatively straight and maintaining the bend in your elbows, inhale and lower the dumbbell in an arc behind your head.",
+                                "Continue lowering until you feel a stretch in your chest and lats, stopping before any discomfort.",
+                                "Exhale and return the dumbbell to the starting position by contracting your chest, following the same arc path.",
+                                "Repeat for the recommended amount of repetitions."
+                            ],
+                            "image": "https://drive.google.com/file/d/1SWrIQG3W_M60Ubu28TNgXz09FENEZuYl/view?usp=drive_link"
+                        },
+                        {
+                            "name": "Pec Deck Flies",
+                            "category": "chest",
+                            "sets": 3,
+                            "reps": "12-15",
+                            "rest": "60 seconds",
+                            "instructions": [
+                                "Adjust the seat of the pec deck machine so that your upper arms are parallel to the floor when gripping the handles.",
+                                "Sit on the machine with your back flat against the pad and grasp the handles or place your forearms against the pads.",
+                                "Keep your elbows bent at a 90-degree angle. This is your starting position.",
+                                "Push the handles or pads together in front of your chest by contracting your chest muscles.",
+                                "Squeeze your chest muscles at the point of maximum contraction.",
+                                "Hold for a brief moment, then slowly return to the starting position in a controlled manner.",
+                                "Repeat for the recommended amount of repetitions."
+                            ],
+                            "image": "https://drive.google.com/file/d/1OpeFVLDVpshn2PmThB5uQUGzEYvDjb3i/view?usp=drive_link"
+                        },
+                        {
+                            "name": "Diamond Pushup",
+                            "category": "triceps",
+                            "sets": 3,
+                            "reps": "12-15",
+                            "rest": "60 seconds",
+                            "instructions": [
+                                "Get into a push-up position on the floor with your hands close together directly under your chest.",
+                                "Position your index fingers and thumbs to touch each other, forming a diamond or triangle shape.",
+                                "Extend your legs back with your feet together or slightly apart, balancing on your toes.",
+                                "Keep your body in a straight line from head to heels, with your core engaged. This is your starting position.",
+                                "Inhale and lower your chest toward your hands by bending your elbows, keeping them close to your body.",
+                                "Continue lowering until your chest nearly touches your hands.",
+                                "Pause briefly at the bottom of the movement.",
+                                "Exhale and push yourself back up to the starting position by extending your elbows, focusing on contracting your triceps.",
+                                "Keep your body straight throughout the entire movement.",
+                                "Repeat for the recommended amount of repetitions."
+                            ],
+                            "image": "https://drive.google.com/file/d/1X5qQ6K8PsExTuUqpe07M5KddT8fXGM8z/view?usp=drive_link"
+                        },
+                        {
+                            "name": "Seated Triceps Extension",
+                            "category": "triceps",
+                            "sets": 3,
+                            "reps": "12-15",
+                            "rest": "60 seconds",
+                            "instructions": [
+                                "Sit on a bench with back support, holding a dumbbell with both hands.",
+                                "Raise the dumbbell overhead at arm's length, with your palms facing up supporting the underside of the weight (diamond grip).",
+                                "Keep your upper arms close to your head with your elbows pointing forward. This is your starting position.",
+                                "While keeping your upper arms stationary, inhale and lower the dumbbell behind your head by bending your elbows.",
+                                "Continue the movement until your forearms touch your biceps.",
+                                "Pause briefly at the bottom of the movement.",
+                                "Exhale and raise the dumbbell back to the starting position by extending your elbows, focusing on contracting your triceps.",
+                                "Maintain control throughout the entire movement.",
+                                "Repeat for the recommended amount of repetitions."
+                            ],
+                            "image": "https://drive.google.com/file/d/1WGNdEnPDgqF3zbXnVAPZIW3KC0JWdw_J/view?usp=drive_link"
+                        },
+                        {
+                            "name": "Triceps Kickback",
+                            "category": "triceps",
+                            "sets": 3,
+                            "reps": "12-15",
+                            "rest": "60 seconds",
+                            "instructions": [
+                                "Hold a dumbbell in each hand and bend forward at the hips until your torso is nearly parallel to the floor.",
+                                "Keep your back straight, knees slightly bent, and head in neutral alignment with your spine.",
+                                "Bend your elbows so your upper arms are parallel to the floor and close to your sides, with forearms pointing toward the floor. This is your starting position.",
+                                "While keeping your upper arms stationary, exhale and extend your elbows by pushing the dumbbells back and up until your arms are fully extended and parallel to the floor.",
+                                "Focus on contracting your triceps at the top of the movement.",
+                                "Hold the contracted position briefly.",
+                                "Inhale and slowly return to the starting position by bending your elbows, lowering the dumbbells in a controlled manner.",
+                                "Repeat for the recommended amount of repetitions."
+                            ],
+                            "image": "https://drive.google.com/file/d/1wxkeHa9IKkFM5zsljFhma1f34QAC16-x/view?usp=drive_link"
+                        },
+                        {
+                            "name": "Triceps Pushdown",
+                            "category": "triceps",
+                            "sets": 3,
+                            "reps": "12-15",
+                            "rest": "60 seconds",
+                            "instructions": [
+                                "Stand facing a high pulley cable machine with a straight bar or rope attachment.",
+                                "Grasp the attachment with an overhand grip (palms facing down) at shoulder width.",
+                                "Stand upright with your feet shoulder-width apart, keeping your back straight and your core engaged.",
+                                "Position your elbows close to your body and bent at approximately 90 degrees. This is your starting position.",
+                                "While keeping your upper arms stationary against your sides, exhale and push the attachment down by extending your elbows until your arms are fully extended.",
+                                "Focus on contracting your triceps at the bottom of the movement.",
+                                "Hold the contracted position briefly.",
+                                "Inhale and slowly return to the starting position in a controlled manner, allowing your elbows to bend to 90 degrees.",
+                                "Repeat for the recommended amount of repetitions."
+                            ],
+                            "image": "https://drive.google.com/file/d/1CIH49ZQcsWIzAonnX8ShSp5PJI_Wzqx2/view?usp=drive_link"
+                        },
+                        {
+                            "name": "Treadmill or Elliptical",
+                            "category": "cardio",
+                            "duration": "30 minutes",
+                            "image": "https://drive.google.com/file/d/1_eS6BGMnBA1wtXu3gzYInny39s_QovOI/view?usp=drive_link"
+                        }
+                    ]
+                },
+                "nutrition": {
+                    "total_calories": 1150,
+                    "meals": {
+                        "breakfast": {
+                            "title": "Spinach & Egg Scramble with Raspberries",
+                            "ingredients": [
+                                "2 eggs",
+                                "30 g fresh spinach",
+                                "60 g raspberries",
+                                "5 g olive oil",
+                                "Salt and pepper to taste"
+                            ],
+                            "calories": 300,
+                            "instructions": "Heat olive oil in a skillet over medium heat. Add spinach and cook until wilted. Beat eggs, pour into the skillet, and scramble with spinach. Serve with raspberries on the side.",
+                            "image": "https://drive.google.com/file/d/1CxMnpTJ4iRPaRnh9bCs1_ryIpm99CIb1/view?usp=drive_link"
+                        },
+                        "lunch": {
+                            "title": "Grilled Chicken Salad with Avocado",
+                            "ingredients": [
+                                "113 g grilled chicken breast",
+                                "60 g mixed greens",
+                                "75 g avocado, sliced",
+                                "40 g cherry tomatoes",
+                                "30 g balsamic vinaigrette"
+                            ],
+                            "calories": 450,
+                            "instructions": "In a bowl, combine mixed greens, cherry tomatoes, and avocado slices. Top with sliced grilled chicken and drizzle with balsamic vinaigrette.",
+                            "image": "https://drive.google.com/file/d/1c7jdV503_7IAwka5FvdmJ3_l2slqkxNW/view?usp=drive_link"
+                        },
+                        "dinner": {
+                            "title": "Quinoa and Chickpea Salad",
+                            "ingredients": [
+                                "85 g cooked quinoa",
+                                "100 g canned chickpeas, rinsed and drained",
+                                "40 g diced cucumber",
+                                "40 g cherry tomatoes, halved",
+                                "30 g chopped red onion",
+                                "30 g lemon juice",
+                                "15 g olive oil",
+                                "Salt and pepper to taste"
+                            ],
+                            "calories": 400,
+                            "instructions": "In a large bowl, combine quinoa, chickpeas, cucumber, cherry tomatoes, and red onion. In a small bowl, whisk together lemon juice, olive oil, salt, and pepper. Pour dressing over salad and toss to combine. Chill before serving.",
+                            "image": "https://drive.google.com/file/d/14j1PnUaXxRHpdtac4SqU2F6idjaBg-0-/view?usp=drive_link"
+                        }
+                    },
+                    "water_intake": "3-4 liters"
+                }
+            },
+            "tuesday": {
+                "workout": {
+                    "type": "Back & Biceps",
+                    "duration": "90 minutes",
+                    "exercises": [
+                        {
+                            "name": "One-Arm Dumbbell Rows",
+                            "category": "back",
+                            "sets": 3,
+                            "reps": "12-15",
+                            "rest": "60 seconds",
+                            "instructions": [
+                                "Place your right knee and right hand on a flat bench for support.",
+                                "Keep your left foot flat on the floor and pick up a dumbbell with your left hand.",
+                                "Your back should be almost parallel to the floor, with the left arm hanging straight down holding the dumbbell.",
+                                "This will be your starting position.",
+                                "Keeping your back straight, pull the dumbbell up toward your hip, keeping your elbow close to your body.",
+                                "At the top of the movement, squeeze your back muscles.",
+                                "Slowly lower the weight back to the starting position.",
+                                "Complete the recommended reps, then switch to the other arm."
+                            ],
+                            "image": "https://drive.google.com/file/d/1CMYHie0vzaaC4B4mSdgRBwECeo5zGN-W/view?usp=drive_link"
+                        },
+                        {
+                            "name": "Lat Pull-Downs",
+                            "category": "back",
+                            "sets": 3,
+                            "reps": "12-15",
+                            "rest": "60 seconds",
+                            "instructions": [
+                                "Sit down on the pull-down machine with a wide bar attached to the top pulley.",
+                                "Grab the bar with a wide overhand grip. The arms should be fully extended and the torso should be straight.",
+                                "Pull the bar down until it touches your upper chest by drawing the shoulders and upper arms down and back.",
+                                "Squeeze your shoulder blades together at the bottom of the movement.",
+                                "After a brief pause at the bottom, slowly return to the starting position with your arms fully extended.",
+                                "Repeat for the recommended amount of repetitions."
+                            ],
+                            "image": "https://drive.google.com/file/d/1-8oHz9lFp6RuZa8twkNZtll8DkjRRq0Y/view?usp=drive_link"
+                        },
+                        {
+                            "name": "Seated Rows",
+                            "category": "back",
+                            "sets": 3,
+                            "reps": "12-15",
+                            "rest": "60 seconds",
+                            "instructions": [
+                                "Sit on the seated row machine with your feet on the footrests and knees slightly bent.",
+                                "Grasp the handles with a neutral grip (palms facing each other).",
+                                "Keep your back straight and pull the handles towards your torso.",
+                                "Pull your shoulder blades back as you bring the bar toward your stomach.",
+                                "Hold the contracted position for a moment as you squeeze your back muscles.",
+                                "Slowly extend your arms back to the starting position.",
+                                "Repeat for the recommended amount of repetitions."
+                            ],
+                            "image": "https://drive.google.com/file/d/1vBCTBwoMnWrb3Ro6vVtmD-KNQYPTxMxI/view?usp=drive_link"
+                        },
+                        {
+                            "name": "Deadlifts",
+                            "category": "back",
+                            "sets": 3,
+                            "reps": "12-15",
+                            "rest": "60 seconds",
+                            "instructions": [
+                                "Stand with your feet shoulder-width apart, with the barbell positioned over the middle of your feet.",
+                                "Bend at the hip and knees, keeping your back straight and grabbing the bar with a shoulder-width grip.",
+                                "Your arms should be just outside your legs, fully extended and perpendicular to the floor.",
+                                "Keep your chest up and your core tight. This is your starting position.",
+                                "Begin the movement by pushing through your heels while maintaining a flat back.",
+                                "Keep the bar close to your body, extending your knees and hips simultaneously until you are standing upright.",
+                                "Lower the weight by hinging at the hips and bending your knees, maintaining your back position.",
+                                "Once the weights touch the ground, you've completed one repetition.",
+                                "Repeat for the recommended amount of repetitions."
+                            ],
+                            "image": "https://drive.google.com/file/d/1VnMRR-6H9aycwXOsvbsD43GuSTG9eP_P/view?usp=drive_link"
+                        },
+                        {
+                            "name": "Dumbbell Push-up Row",
+                            "category": "back",
+                            "sets": 3,
+                            "reps": "12-15",
+                            "rest": "60 seconds",
+                            "instructions": [
+                                "Get into a push-up position with your hands grasping the handles of two dumbbells placed shoulder-width apart.",
+                                "Your body should form a straight line from your head to your heels.",
+                                "Lower your body by bending your elbows until your chest nearly touches the floor.",
+                                "Push back up to the starting position.",
+                                "Once at the top, row one dumbbell up by pulling your elbow back and keeping it close to your body.",
+                                "Lower the dumbbell back to the starting position.",
+                                "Perform another push-up and then row with the opposite arm.",
+                                "Continue alternating sides for the recommended amount of repetitions."
+                            ],
+                            "image": "https://drive.google.com/file/d/1CGhCy4whiJxdPwIp7Rxn90D6zfhyI79m/view?usp=drive_link"
+                        },
+                        {
+                            "name": "Back Extensions",
+                            "category": "back",
+                            "sets": 3,
+                            "reps": "12-15",
+                            "rest": "60 seconds",
+                            "instructions": [
+                                "Adjust the machine so that your thighs are supported on the pads and your hips are just beyond the edge.",
+                                "Position yourself with your ankles secured under the footpads and your body straight with hands crossed over your chest or behind your head.",
+                                "This will be your starting position.",
+                                "Slowly bend forward at the waist as far as you can while keeping your back flat.",
+                                "Slowly raise your torso back to the initial position as you maintain a straight back.",
+                                "Repeat for the recommended amount of repetitions."
+                            ],
+                            "image": "https://drive.google.com/file/d/1ZWVb-Mp6uEtLTM0dlaNO9JaCiW_qLSE_/view?usp=drive_link"
+                        },
+                        {
+                            "name": "Curls",
+                            "category": "biceps",
+                            "sets": 3,
+                            "reps": "12-15",
+                            "rest": "60 seconds",
+                            "instructions": [
+                                "Stand up straight with a dumbbell in each hand at arm's length.",
+                                "Keep your elbows close to your torso and rotate the palms of your hands until they are facing forward.",
+                                "This will be your starting position.",
+                                "While keeping your upper arms stationary, exhale and curl the weights while contracting your biceps.",
+                                "Continue to raise the weights until your biceps are fully contracted and the dumbbells are at shoulder level.",
+                                "Hold the contracted position for a brief pause as you squeeze your biceps.",
+                                "Then, inhale and slowly begin to lower the dumbbells back to the starting position.",
+                                "Repeat for the recommended amount of repetitions."
+                            ],
+                            "image": "https://drive.google.com/file/d/1cGdyJBa1yoguNrTF8Hs8QzBSQm-UzbOF/view?usp=drive_link"
+                        },
+                        {
+                            "name": "Low Pulley Curl",
+                            "category": "biceps",
+                            "sets": 3,
+                            "reps": "12-15",
+                            "rest": "60 seconds",
+                            "instructions": [
+                                "Stand facing a low pulley machine with a straight bar attached to the cable.",
+                                "Grab the bar with an underhand grip (palms facing up) at shoulder width.",
+                                "Stand up straight about 1-2 feet from the pulley with your arms fully extended and your feet shoulder width apart.",
+                                "This is your starting position.",
+                                "While keeping your upper arms stationary, exhale and curl the bar up towards your shoulders.",
+                                "Continue lifting until your biceps are fully contracted and the bar is at shoulder level.",
+                                "Hold the contracted position for a brief moment while squeezing your biceps.",
+                                "Inhale and slowly lower the bar back to the starting position.",
+                                "Repeat for the recommended amount of repetitions."
+                            ],
+                            "image": "https://drive.google.com/file/d/1j41PQseoZa0nh0w-EWpEJxHxgmPERxmV/view?usp=drive_link"
+                        },
+                        {
+                            "name": "Cable Biceps Curl",
+                            "category": "biceps",
+                            "sets": 3,
+                            "reps": "12-15",
+                            "rest": "60 seconds",
+                            "instructions": [
+                                "Stand up with your torso upright while holding a cable curl bar that is attached to a low pulley.",
+                                "Grab the cable bar at shoulder width using an underhand grip (palms facing up). Keep your elbows close to your torso.",
+                                "The starting position: your arms should be fully extended and the bar should be at thigh level.",
+                                "While keeping your upper arms stationary, curl the weight forward while contracting the biceps.",
+                                "Continue the movement until your biceps are fully contracted and the bar is at shoulder level.",
+                                "Hold the contracted position for a brief moment as you squeeze your biceps.",
+                                "Slowly return to the starting position as you breathe in.",
+                                "Repeat for the recommended amount of repetitions."
+                            ],
+                            "image": "https://drive.google.com/file/d/145QHc3PHM8NDsibYzLps67cRVFYSZjVM/view?usp=drive_link"
+                        },
+                        {
+                            "name": "Treadmill or Elliptical",
+                            "category": "cardio",
+                            "duration": "30 minutes",
+                            "image": "https://drive.google.com/file/d/1_eS6BGMnBA1wtXu3gzYInny39s_QovOI/view?usp=drive_link"
+                        }
+                    ]
+                },
+                "nutrition": {
+                    "total_calories": 1250,
+                    "meals": {
+                        "breakfast": {
+                            "title": "Protein Pancakes with Banana",
+                            "ingredients": [
+                                "1 banana",
+                                "2 eggs",
+                                "40 g oats",
+                                "30 g protein powder",
+                                "5 g baking powder"
+                            ],
+                            "calories": 400,
+                            "instructions": "Blend all ingredients until smooth. Pour batter onto a heated non-stick skillet, cooking pancakes until bubbles form and edges are set. Flip and cook until golden brown.",
+                            "image": "https://drive.google.com/file/d/1XlwBh1CS5FbH6dVSSWeKK23nGPIhjong/view?usp=drive_link"
+                        },
+                        "lunch": {
+                            "title": "Turkey and Hummus Wrap",
+                            "ingredients": [
+                                "1 whole wheat tortilla",
+                                "85 g sliced turkey breast",
+                                "30 g hummus",
+                                "30 g spinach leaves",
+                                "40 g shredded carrots"
+                            ],
+                            "calories": 350,
+                            "instructions": "Spread hummus on the tortilla. Layer with turkey slices, spinach, and shredded carrots. Roll up tightly and slice in half.",
+                            "image": "https://drive.google.com/file/d/1Jd1IHeXLtSkTYBNk-gVdC9OPi2RuUj-P/view?usp=drive_link"
+                        },
+                        "dinner": {
+                            "title": "Grilled Salmon with Quinoa and Steamed Broccoli",
+                            "ingredients": [
+                                "1 salmon fillet (170 g)",
+                                "85 g cooked quinoa",
+                                "150 g broccoli florets",
+                                "15 g lemon juice",
+                                "5 g olive oil",
+                                "Salt and pepper to taste"
+                            ],
+                            "calories": 500,
+                            "instructions": "Preheat grill to medium-high heat. Season salmon with lemon juice, salt, and pepper. Grill salmon for 4-5 minutes on each side until cooked through. Steam broccoli until tender. Serve salmon with quinoa and steamed broccoli, drizzled with olive oil.",
+                            "image": "https://drive.google.com/file/d/1GRSUsKpKP3YBEChdUO_HPpNctbaKNLNA/view?usp=drive_link"
+                        }
+                    },
+                    "water_intake": "3-4 liters"
+                }
+            },
+            "wednesday": {
+                "workout": {
+                    "type": "Shoulders & Abs",
+                    "duration": "90 minutes",
+                    "exercises": [
+                        {
+                            "name": "Dumbbell Presses",
+                            "category": "shoulders",
+                            "sets": 3,
+                            "reps": "12-15",
+                            "rest": "60 seconds",
+                            "instructions": [
+                                "Sit on a bench with back support, holding a dumbbell in each hand at shoulder height.",
+                                "Position the dumbbells with your palms facing forward and your elbows bent at about 90 degrees.",
+                                "This is your starting position.",
+                                "Exhale and push the dumbbells upward until your arms are fully extended overhead.",
+                                "Keep your head straight and looking forward throughout the movement.",
+                                "Pause briefly at the top, ensuring not to lock your elbows.",
+                                "Inhale and slowly lower the dumbbells back to the starting position.",
+                                "Repeat for the recommended amount of repetitions."
+                            ],
+                            "image": "https://drive.google.com/file/d/1BZq3DvXOTUJQ-dQAh5xgSKV57XXCO5AU/view?usp=drive_link"
+                        },
+                        {
+                            "name": "Front Raises",
+                            "category": "shoulders",
+                            "sets": 3,
+                            "reps": "12-15",
+                            "rest": "60 seconds",
+                            "instructions": [
+                                "Stand upright with your feet shoulder-width apart, holding a dumbbell in each hand in front of your thighs.",
+                                "Your palms should be facing your body.",
+                                "Keep your back straight and your core engaged. This is your starting position.",
+                                "Keeping your arms straight with a slight bend at the elbows, exhale and raise the dumbbells forward and upward until they reach eye level.",
+                                "Your palms should continue facing downward throughout the movement.",
+                                "Pause briefly at the top of the movement.",
+                                "Inhale and slowly lower the dumbbells back to the starting position in a controlled manner.",
+                                "Repeat for the recommended amount of repetitions."
+                            ],
+                            "image": "https://drive.google.com/file/d/1YZG8xujbwaE6q1V3y5q5Y163pirx110T/view?usp=drive_link"
+                        },
+                        {
+                            "name": "Pec Deck Rear-Delt Laterals",
+                            "category": "shoulders",
+                            "sets": 3,
+                            "reps": "12-15",
+                            "rest": "60 seconds",
+                            "instructions": [
+                                "Adjust the seat of a pec deck machine so that when seated, your chest is against the back pad.",
+                                "Sit facing the padded side of the machine (reverse of how you would sit for chest flyes).",
+                                "Grasp the handles with your arms extended in front of you.",
+                                "This will be your starting position.",
+                                "Exhale and pull the handles out to your sides in a wide arc by contracting your rear deltoids.",
+                                "Continue the movement until your upper arms are approximately parallel to the floor.",
+                                "Squeeze your shoulder blades together at the point of maximum contraction.",
+                                "Hold the contracted position briefly.",
+                                "Inhale and slowly return to the starting position in a controlled manner.",
+                                "Repeat for the recommended amount of repetitions."
+                            ],
+                            "image": "https://drive.google.com/file/d/1IAaezzlCJ0WoeUZCrjyzVl54LmVm-IFE/view?usp=drive_link"
+                        },
+                        {
+                            "name": "Upright Rows",
+                            "category": "shoulders",
+                            "sets": 3,
+                            "reps": "12-15",
+                            "rest": "60 seconds",
+                            "instructions": [
+                                "Stand with your feet shoulder-width apart, holding a barbell with an overhand grip (palms facing your body) at thigh level.",
+                                "Your hands should be positioned slightly narrower than shoulder width apart.",
+                                "Keep your back straight and your core engaged. This is your starting position.",
+                                "Exhale and pull the barbell vertically up along your body to chest level, leading with your elbows.",
+                                "Your elbows should point outward and remain higher than your wrists throughout the movement.",
+                                "The bar should be close to your body during the lift.",
+                                "Pause briefly at the top of the movement, focusing on squeezing your deltoids and traps.",
+                                "Inhale and slowly lower the barbell back to the starting position in a controlled manner.",
+                                "Repeat for the recommended amount of repetitions.",
+                                "Note: Maintain moderate width grip position to reduce shoulder impingement risk."
+                            ],
+                            "image": "https://drive.google.com/file/d/1dQkOYYhrx7Xc13lGIJ7f9Enh3Vf0jFHT/view?usp=drive_link"
+                        },
+                        {
+                            "name": "Front Weight Raise",
+                            "category": "shoulders",
+                            "sets": 3,
+                            "reps": "12-15",
+                            "rest": "60 seconds",
+                            "instructions": [
+                                "Stand upright with your feet shoulder-width apart, holding a weight plate with both hands at the bottom edge.",
+                                "Hold the plate in front of your thighs with your arms extended and a slight bend at the elbows.",
+                                "Keep your back straight and your core engaged. This is your starting position.",
+                                "Exhale and raise the weight plate forward and upward, keeping your arms extended until the plate reaches eye level.",
+                                "Pause briefly at the top of the movement.",
+                                "Inhale and slowly lower the weight plate back to the starting position in a controlled manner.",
+                                "Repeat for the recommended amount of repetitions."
+                            ],
+                            "image": "https://drive.google.com/file/d/15Pnw37ew9321BgLccyRxKESDSJCQfH3b/view?usp=drive_link"
+                        },
+                        {
+                            "name": "Bodyweight Crunch",
+                            "category": "abs",
+                            "sets": 3,
+                            "reps": "15-30",
+                            "rest": "60 seconds",
+                            "instructions": [
+                                "Lie on your back with knees bent and feet flat on the floor.",
+                                "Place your hands lightly behind your head or across your chest.",
+                                "Engage your core muscles and lift your shoulders and upper back off the floor.",
+                                "Keep your lower back pressed into the floor throughout the movement.",
+                                "Exhale as you contract upward and inhale as you return to the starting position.",
+                                "Focus on a slow, controlled movement rather than using momentum.",
+                                "Repeat for the desired number of repetitions."
+                            ],
+                            "image": "https://drive.google.com/file/d/1RQVU9z3JWrhYJiablooGP4pP1uQMqqhM/view?usp=drive_link"
+                        },
+                        {
+                            "name": "Bodyweight Crunch 2",
+                            "category": "abs",
+                            "sets": 3,
+                            "reps": "15-30",
+                            "rest": "60 seconds",
+                            "instructions": [
+                                "Lie flat on your back with your knees bent and feet flat on the floor, hip-width apart.",
+                                "Place your hands across your chest or lightly behind your ears.",
+                                "Tuck your chin slightly to maintain a neutral neck position.",
+                                "Engage your core muscles and exhale as you lift your shoulders and upper back off the floor.",
+                                "Hold for a brief pause at the top of the movement.",
+                                "Inhale as you slowly lower your upper body back to the starting position.",
+                                "Focus on using your abdominal muscles throughout the entire movement.",
+                                "Repeat for the recommended number of repetitions."
+                            ],
+                            "image": "https://drive.google.com/file/d/1pi_BHdK9aYvQgMc8IHPuaWXt8i-z3Sl7/view?usp=drive_link"
+                        },
+                        {
+                            "name": "Bodyweight Toe Touch",
+                            "category": "abs",
+                            "sets": 3,
+                            "reps": "15-30",
+                            "rest": "60 seconds",
+                            "instructions": [
+                                "Lie on your back with your legs extended straight up toward the ceiling.",
+                                "Keep your legs together and perpendicular to the floor.",
+                                "Extend your arms toward your feet, keeping them straight.",
+                                "Engage your core and lift your shoulders and upper back off the floor.",
+                                "Reach toward your toes with your fingertips, trying to touch them if possible.",
+                                "Lower your upper body back to the starting position in a controlled manner.",
+                                "Maintain the vertical position of your legs throughout the exercise.",
+                                "Repeat for the recommended number of repetitions."
+                            ],
+                            "image": "https://drive.google.com/file/d/1l40taBdbccqXWzHJTmTOL_coPRui3t29/view?usp=drive_link"
+                        },
+                        {
+                            "name": "Twisting Hip Raise",
+                            "category": "abs",
+                            "sets": 3,
+                            "reps": "15-30",
+                            "rest": "60 seconds",
+                            "instructions": [
+                                "Lie on your back with your legs extended toward the ceiling and arms out to the sides for stability.",
+                                "Keep your shoulders flat on the ground throughout the exercise.",
+                                "Engage your core and lift your hips slightly off the floor.",
+                                "Twist your hips to one side, lowering your legs about 45 degrees in that direction.",
+                                "Keep your legs together and straight throughout the movement.",
+                                "Return to the center position with your legs pointing toward the ceiling.",
+                                "Twist to the opposite side, mirroring the movement.",
+                                "Continue alternating sides in a controlled manner.",
+                                "Focus on initiating the movement from your core, not your legs.",
+                                "Complete the recommended number of repetitions on each side."
+                            ],
+                            "image": "https://drive.google.com/file/d/16l6gy_wBW9FDJnXm2hTNmBFHXzlCz3ut/view?usp=drive_link"
+                        },
+                        {
+                            "name": "Dumbbell Side Bends",
+                            "category": "abs",
+                            "sets": 3,
+                            "reps": "15-30",
+                            "rest": "60 seconds",
+                            "instructions": [
+                                "Stand with your feet shoulder-width apart and knees slightly bent.",
+                                "Hold a dumbbell in one hand, letting it hang at your side.",
+                                "Place your free hand behind your head or on your hip.",
+                                "Keep your back straight and core engaged throughout the exercise.",
+                                "Bend sideways toward the side holding the dumbbell as far as comfortably possible.",
+                                "Contract your obliques and return to the starting position.",
+                                "Complete all repetitions on one side before switching the dumbbell to the other hand.",
+                                "Avoid leaning forward or backward during the movement.",
+                                "Maintain controlled breathing throughout the exercise."
+                            ],
+                            "image": "https://drive.google.com/file/d/1vRsdlqRh-9wVLKG9t5MK4rARADhiQSj2/view?usp=drive_link"
+                        }
+                    ]
+                },
+                "nutrition": {
+                    "total_calories": 1120,
+                    "meals": {
+                        "breakfast": {
+                            "title": "Chia Seed Smoothie with Berries",
+                            "ingredients": [
+                                "240 g almond milk",
+                                "60 g mixed berries",
+                                "15 g chia seeds",
+                                "30 g vanilla protein powder",
+                                "5 g honey"
+                            ],
+                            "calories": 250,
+                            "instructions": "Combine all ingredients in a blender and blend until smooth. Serve immediately.",
+                            "image": "https://drive.google.com/file/d/1Ab2Xnp1OgpGq6EfW2tWeon8JFom6CrNQ/view?usp=drive_link"
+                        },
+                        "lunch": {
+                            "title": "Quinoa and Black Bean Bowl",
+                            "ingredients": [
+                                "85 g cooked quinoa",
+                                "120 g black beans",
+                                "40 g corn kernels",
+                                "40 g diced bell peppers",
+                                "30 g lime juice",
+                                "15 g chopped cilantro"
+                            ],
+                            "calories": 400,
+                            "instructions": "In a bowl, mix cooked quinoa, black beans, corn, and bell peppers. Drizzle with lime juice and sprinkle with chopped cilantro.",
+                            "image": "https://drive.google.com/file/d/18uy8axLHh4OWYn5JOF8vLhqmGvDxwdkT/view?usp=drive_link"
+                        },
+                        "dinner": {
+                            "title": "Turkey Bolognese with Whole Wheat Spaghetti",
+                            "ingredients": [
+                                "113 g ground turkey",
+                                "120 g marinara sauce",
+                                "120 g diced tomatoes",
+                                "40 g chopped onion",
+                                "1 clove garlic, minced",
+                                "5 g dried oregano",
+                                "5 g dried basil",
+                                "100 g cooked whole wheat spaghetti",
+                                "5 g olive oil",
+                                "Salt and pepper to taste"
+                            ],
+                            "calories": 480,
+                            "instructions": "Heat olive oil in a skillet over medium heat. Add onion and garlic; sauté until translucent. Add ground turkey and cook until browned. Stir in marinara sauce, diced tomatoes, oregano, basil, salt, and pepper. Simmer for 15 minutes. Serve over cooked whole wheat spaghetti.",
+                            "image": "https://drive.google.com/file/d/107acCKxuEyzMJVM0Htby4-O1YXe7DOpX/view?usp=drive_link"
+                        }
+                    },
+                    "water_intake": "3-4 liters"
+                }
+            },
+            "thursday": {
+                "workout": {
+                    "type": "Legs & Calvs",
+                    "duration": "90 minutes",
+                    "exercises": [
+                        {
+                            "name": "Barbell Squat",
+                            "category": "legs",
+                            "sets": 3,
+                            "reps": "12-15",
+                            "rest": "60 seconds",
+                            "instructions": [
+                                "Position a barbell at upper chest height on a squat rack.",
+                                "Step under the bar and position it across your upper back, resting on your trapezius muscles, not your neck.",
+                                "Grasp the bar with a wider-than-shoulder-width grip for stability.",
+                                "Lift the bar off the rack by straightening your legs and step back.",
+                                "Position your feet shoulder-width apart with toes pointed slightly outward.",
+                                "This is your starting position.",
+                                "Begin the movement by inhaling and bending your knees and hips simultaneously, as if sitting back into a chair.",
+                                "Keep your back straight, chest up, and knees tracking over your toes.",
+                                "Continue until your thighs are parallel to the ground or slightly below, depending on your flexibility and goals.",
+                                "Exhale and push through your heels to return to the starting position, extending your knees and hips.",
+                                "Repeat for the recommended amount of repetitions."
+                            ],
+                            "image": "https://drive.google.com/file/d/1VJByZsn5Ux6k07uuseS2l1VJ7f-F0MfQ/view?usp=drive_link"
+                        },
+                        {
+                            "name": "Leg Extensions",
+                            "category": "legs",
+                            "sets": 3,
+                            "reps": "12-15",
+                            "rest": "60 seconds",
+                            "instructions": [
+                                "Sit on a leg extension machine with your back against the backrest and adjust the pad so it sits on top of your lower shin, just above your feet.",
+                                "Grasp the side handles of the machine for support.",
+                                "Ensure your knees are aligned with the machine's pivot point. This is your starting position.",
+                                "Exhale and extend your legs to the maximum as you squeeze your quadriceps.",
+                                "Hold the contracted position for a brief moment at the top of the movement.",
+                                "Inhale and slowly return to the starting position without letting the weight stack touch down.",
+                                "Repeat for the recommended amount of repetitions."
+                            ],
+                            "image": "https://drive.google.com/file/d/1MNhSnvxXLxlWqbt1mk1odkD4VwFoKnKN/view?usp=drive_link"
+                        },
+                        {
+                            "name": "Seated Leg Curls",
+                            "category": "legs",
+                            "sets": 3,
+                            "reps": "12-15",
+                            "rest": "60 seconds",
+                            "instructions": [
+                                "Adjust the seated leg curl machine to fit your body size and sit with your back against the backrest.",
+                                "Place the back of your lower legs on top of the padded lever, a few inches below your calves.",
+                                "Position your knees just beyond the edge of the seat and secure the lap pad against your thighs, just above the knees.",
+                                "Grasp the handles on the machine for support.",
+                                "This will be your starting position with your legs fully extended.",
+                                "Exhale and pull the machine lever as far as possible toward the back of your thighs by flexing your knees.",
+                                "Hold the contracted position for a brief moment and squeeze your hamstrings.",
+                                "Inhale and slowly return to the starting position in a controlled manner.",
+                                "Repeat for the recommended amount of repetitions."
+                            ],
+                            "image": "https://drive.google.com/file/d/1qIqQvo0lxszusPPH9U8Fgw1EUNJ2W2HZ/view?usp=drive_link"
+                        },
+                        {
+                            "name": "Single Leg Split Squat",
+                            "category": "legs",
+                            "sets": 3,
+                            "reps": "12-15",
+                            "rest": "60 seconds",
+                            "instructions": [
+                                "Stand in a split stance with your right foot forward and left foot back, approximately 2-3 feet apart.",
+                                "Your right foot should be flat on the ground, while your left foot is on the ball of the foot with the heel raised.",
+                                "Keep your torso upright, core engaged, and hands on your hips or at your sides for balance.",
+                                "This is your starting position.",
+                                "Inhale and lower your body by bending both knees until your back knee almost touches the ground.",
+                                "Your front knee should track over your toes and form a 90-degree angle at the bottom position.",
+                                "Exhale and push through your front heel to return to the starting position.",
+                                "Complete all repetitions on one leg before switching to the other side.",
+                                "Repeat for the recommended amount of repetitions."
+                            ],
+                            "image": "https://drive.google.com/file/d/1a5I8sdl4nWW5dxCTBw4l8V_dlyiapFtB/view?usp=drive_link"
+                        },
+                        {
+                            "name": "Angled Leg Presses",
+                            "category": "legs",
+                            "sets": 3,
+                            "reps": "12-15",
+                            "rest": "60 seconds",
+                            "instructions": [
+                                "Sit on the leg press machine with your back against the padded support.",
+                                "Place your feet on the platform at shoulder-width apart, with toes slightly pointed outward.",
+                                "Release the safety catches and grasp the handles alongside the seat for support.",
+                                "Lower the platform by bending your knees until they form approximately a 90-degree angle.",
+                                "Ensure your knees track in line with your toes and don't extend beyond them.",
+                                "This is your starting position.",
+                                "Push the platform away by extending your knees and hips, without locking your knees at the top.",
+                                "Exhale as you push the weight up.",
+                                "Slowly return to the starting position while inhaling.",
+                                "Repeat for the recommended amount of repetitions."
+                            ],
+                            "image": "https://drive.google.com/file/d/1PkOggtVF-qqNXQUCL_hxCzh4TWwvziwL/view?usp=drive_link"
+                        },
+                        {
+                            "name": "Dumbbell Side Lunge",
+                            "category": "legs",
+                            "sets": 3,
+                            "reps": "12-15",
+                            "rest": "60 seconds",
+                            "instructions": [
+                                "Hold a dumbbell in each hand and stand with your feet about shoulder-width apart.",
+                                "Keep your back straight, chest up, and arms hanging at your sides. This is your starting position.",
+                                "Take a wide step to the side with your right foot, keeping your toes pointed forward.",
+                                "Bend your right knee and push your hips back, lowering your body while keeping your left leg straight.",
+                                "Lower until your right thigh is parallel to the ground, with the dumbbells positioned near your right foot.",
+                                "Push off with your right foot to return to the starting position.",
+                                "Repeat on the other side by stepping out with your left foot.",
+                                "Continue alternating sides for the recommended amount of repetitions."
+                            ],
+                            "image": "https://drive.google.com/file/d/11YGKuGuTsVJr67m1ZcXx2rpnWiqv7otI/view?usp=drive_link"
+                        },
+                        {
+                            "name": "Toe Raises",
+                            "category": "calvs",
+                            "sets": 3,
+                            "reps": "12-15",
+                            "rest": "60 seconds",
+                            "instructions": [
+                                "Stand on a flat surface with your feet hip-width apart and toes pointing forward.",
+                                "You may hold onto something stable for balance if needed, such as a wall or railing.",
+                                "Keep your torso straight and core engaged. This is your starting position.",
+                                "Raise your heels off the ground as high as possible by pushing through the balls of your feet.",
+                                "Hold the contracted position at the top for a brief moment.",
+                                "Slowly lower your heels back to the ground in a controlled manner.",
+                                "Exhale as you raise your heels and inhale as you lower them.",
+                                "For added difficulty, you can perform this exercise on the edge of a step to increase range of motion.",
+                                "Repeat for the recommended amount of repetitions."
+                            ],
+                            "image": "https://drive.google.com/file/d/1jqOJAq3gQYCzNhYf-CK1zK2JlNSxteC7/view?usp=drive_link"
+                        },
+                        {
+                            "name": "Dumbbell Calf Raise",
+                            "category": "calvs",
+                            "sets": 3,
+                            "reps": "12-15",
+                            "rest": "60 seconds",
+                            "instructions": [
+                                "Hold a dumbbell in each hand with your arms fully extended by your sides.",
+                                "Place the balls of your feet on a block or step with your heels extending off.",
+                                "Adjust your posture to be upright with your torso straight. This will be your starting position.",
+                                "Raise your heels as high as possible by contracting your calf muscles.",
+                                "Hold the contracted position at the top for a brief moment.",
+                                "Slowly lower your heels below the level of the step, feeling a stretch in your calves.",
+                                "Exhale as you raise your heels and inhale as you lower them.",
+                                "Repeat for the recommended amount of repetitions."
+                            ],
+                            "image": "https://drive.google.com/file/d/1m91XOOCv5J7zEtxuNssiamW6PwwoPZ-E/view?usp=drive_link"
+                        },
+                        {
+                            "name": "Barbell Calf Raise",
+                            "category": "calvs",
+                            "sets": 3,
+                            "reps": "12-15",
+                            "rest": "60 seconds",
+                            "instructions": [
+                                "Place a block or step in front of you and position a loaded barbell across your upper back, resting it on your trapezius muscles.",
+                                "Stand upright with your torso straight and the balls of your feet on the edge of the block, heels extending off.",
+                                "This will be your starting position.",
+                                "Raise your heels off the floor by contracting your calf muscles, lifting as high as possible.",
+                                "Hold the contracted position for a moment at the top.",
+                                "Slowly lower your heels back to the starting position, stretching your calves.",
+                                "Inhale as you lower your heels and exhale as you raise them.",
+                                "Repeat for the recommended amount of repetitions."
+                            ],
+                            "image": "https://drive.google.com/file/d/1SyZv1jqHC5REVc7Bsrhr9OAcH9udEbRQ/view?usp=drive_link"
+                        }
+                    ]
+                },
+                "nutrition": {
+                    "total_calories": 1090,
+                    "meals": {
+                        "breakfast": {
+                            "title": "Oatmeal with Almond Butter and Banana",
+                            "ingredients": [
+                                "40 g rolled oats",
+                                "240 g water or milk",
+                                "15 g almond butter",
+                                "½ banana, sliced",
+                                "5 g cinnamon"
+                            ],
+                            "calories": 350,
+                            "instructions": "Cook oats with water or milk according to package instructions. Stir in almond butter and cinnamon. Top with banana slices.",
+                            "image": "https://drive.google.com/file/d/1Amjxx-CI_UDDXaUsQx7wyM_uwdrcawF2/view?usp=drive_link"
+                        },
+                        "lunch": {
+                            "title": "Egg Salad Sandwich on Whole Grain Bread",
+                            "ingredients": [
+                                "2 slices whole grain bread",
+                                "2 hard-boiled eggs, chopped",
+                                "15 g light mayonnaise",
+                                "5 g mustard",
+                                "Salt and pepper to taste"
+                            ],
+                            "calories": 350,
+                            "instructions": "In a bowl, combine chopped eggs, mayonnaise, mustard, salt, and pepper. Spread the mixture between the bread slices.",
+                            "image": "https://drive.google.com/file/d/1DYevbtohXD9gfvuiU6LdYj2OaUzW04WG/view?usp=drive_link"
+                        },
+                        "dinner": {
+                            "title": "Chickpea and Spinach Curry",
+                            "ingredients": [
+                                "100 g canned chickpeas, rinsed and drained",
+                                "30 g fresh spinach leaves",
+                                "120 g diced tomatoes",
+                                "40 g chopped onion",
+                                "1 clove garlic, minced",
+                                "5 g curry powder",
+                                "5 g ground cumin",
+                                "5 g ground turmeric",
+                                "5 g olive oil",
+                                "Salt and pepper to taste"
+                            ],
+                            "calories": 390,
+                            "instructions": "Heat olive oil in a skillet over medium heat. Add onion and garlic; sauté until translucent. Stir in curry powder, cumin, and turmeric; cook for 1 minute. Add chickpeas and diced tomatoes; simmer for 10 minutes. Add spinach and cook until wilted. Season with salt and pepper.",
+                            "image": "https://drive.google.com/file/d/1li7cDpouZKLyjVFEFTw0B_W3AjPpKqGs/view?usp=drive_link"
+                        }
+                    },
+                    "water_intake": "3-4 liters"
+                }
+            },
+            "friday": {
+                "workout": {
+                    "type": "Rest Day"
+                },
+                "nutrition": {
+                    "total_calories": 1120,
+                    "meals": {
+                        "breakfast": {
+                            "title": "Peanut Butter Banana Toast",
+                            "ingredients": [
+                                "1 slice whole-grain bread",
+                                "15 g peanut butter",
+                                "½ banana, sliced",
+                                "5 g honey",
+                                "Sprinkle of cinnamon"
+                            ],
+                            "calories": 320,
+                            "instructions": "Toast the bread slice. Spread peanut butter, layer banana slices, drizzle honey, and sprinkle cinnamon on top.",
+                            "image": "https://drive.google.com/file/d/1Otb8ixKyarn8lTwDkNcr73HD29jbNB_I/view?usp=drive_link"
+                        },
+                        "lunch": {
+                            "title": "Chicken & Veggie Stir-Fry",
+                            "ingredients": [
+                                "113 g chicken breast, sliced",
+                                "150 g mixed vegetables (broccoli, bell peppers, snow peas)",
+                                "15 g soy sauce",
+                                "5 g sesame oil",
+                                "1 clove garlic, minced",
+                                "100 g cooked brown rice"
+                            ],
+                            "calories": 350,
+                            "instructions": "In a skillet, heat sesame oil and sauté garlic. Add chicken and cook until browned. Stir in vegetables and soy sauce, cooking for 5-7 minutes. Serve over cooked brown rice.",
+                            "image": "https://drive.google.com/file/d/1xwDUpQpCRAwqC4EEfj23pql834kJyYrh/view?usp=drive_link"
+                        },
+                        "dinner": {
+                            "title": "Spinach, Tomato & Feta Cheese Stuffed Chicken Breast with Brown Rice",
+                            "ingredients": [
+                                "1 boneless, skinless chicken breast",
+                                "15 g fresh spinach, chopped",
+                                "40 g sun-dried tomatoes, chopped",
+                                "40 g feta cheese, crumbled",
+                                "100 g cooked brown rice",
+                                "5 g olive oil",
+                                "Salt and pepper to taste"
+                            ],
+                            "calories": 450,
+                            "instructions": "Preheat oven to 375°F (190°C). Slice the chicken breast horizontally to create a pocket. In a bowl, mix spinach, sun-dried tomatoes, and feta cheese. Stuff the mixture into the chicken breast and secure with toothpicks. Season with salt and pepper. Heat olive oil in a skillet over medium heat and sear the chicken for 2-3 minutes on each side. Transfer to a baking dish and bake for 20-25 minutes until cooked through. Serve with cooked brown rice.",
+                            "image": "https://drive.google.com/file/d/1LW34OuuJr6oDa-bxkkaPQ524_MGAs8sV/view?usp=drive_link"
+                        }
+                    },
+                    "water_intake": "3-4 liters"
+                }
+            },
+            "saturday": {
+                "workout": {
+                    "type": "Rest Day"
+                },
+                "nutrition": {
+                    "total_calories": 1050,
+                    "meals": {
+                        "breakfast": {
+                            "title": "Avocado Toast with Burrata",
+                            "ingredients": [
+                                "1 slice whole-grain bread",
+                                "75 g avocado, sliced",
+                                "28 g burrata cheese",
+                                "Salt and pepper to taste",
+                                "Optional: cherry tomatoes, arugula"
+                            ],
+                            "calories": 350,
+                            "instructions": "Toast the bread slice. Layer with avocado slices and burrata cheese. Season with salt and pepper. Top with cherry tomatoes and arugula if desired.",
+                            "image": "https://drive.google.com/file/d/1qp_WL0XwjI_3EKTIkZcZryoyCnKnzuY-/view?usp=drive_link"
+                        },
+                        "lunch": {
+                            "title": "Vegetable and Hummus Wrap",
+                            "ingredients": [
+                                "1 whole wheat tortilla",
+                                "30 g hummus",
+                                "60 g shredded carrots",
+                                "40 g diced cucumber",
+                                "40 g bell peppers, sliced",
+                                "15 g spinach leaves"
+                            ],
+                            "calories": 300,
+                            "instructions": "Spread hummus on the tortilla. Layer with carrots, cucumber, bell peppers, and spinach leaves. Roll up and slice.",
+                            "image": "https://drive.google.com/file/d/1CKzDDlW7t0-12wE6S5ekc6C5KOtlDTbj/view?usp=drive_link"
+                        },
+                        "dinner": {
+                            "title": "Tofu and Vegetable Stir-Fry with Brown Rice",
+                            "ingredients": [
+                                "113 g firm tofu, cubed",
+                                "150 g mixed vegetables (broccoli, bell peppers, snap peas)",
+                                "1 clove garlic, minced",
+                                "15 g low-sodium soy sauce",
+                                "5 g sesame oil",
+                                "100 g cooked brown rice"
+                            ],
+                            "calories": 400,
+                            "instructions": "Heat sesame oil in a skillet over medium-high heat. Add garlic and tofu; cook until tofu is golden brown. Add mixed vegetables and stir-fry until tender-crisp. Stir in soy sauce and cook for another minute. Serve over cooked brown rice.",
+                            "image": "https://drive.google.com/file/d/1DR5VrWUIw4cG-15Btah-WxT8R_huijcm/view?usp=drive_link"
+                        }
+                    },
+                    "water_intake": "3-4 liters"
+                }
+            },
+            "sunday": {
+                "workout": {
+                    "type": "Rest Day"
+                },
+                "nutrition": {
+                    "total_calories": 1120,
+                    "meals": {
+                        "breakfast": {
+                            "title": "Cottage Cheese with Pineapple",
+                            "ingredients": [
+                                "240 g low-fat cottage cheese",
+                                "120 g pineapple chunks",
+                                "15 g chia seeds"
+                            ],
+                            "calories": 300,
+                            "instructions": "In a bowl, combine cottage cheese, pineapple chunks, and chia seeds. Mix well and serve.",
+                            "image": "https://drive.google.com/file/d/1ukaRU4S8V_PkeBRw6gMIdRCPFkI_RBxw/view?usp=drive_link"
+                        },
+                        "lunch": {
+                            "title": "Chickpea and Avocado Salad",
+                            "ingredients": [
+                                "200 g canned chickpeas, rinsed",
+                                "75 g avocado, diced",
+                                "40 g diced cucumber",
+                                "30 g lemon juice",
+                                "Salt and pepper to taste"
+                            ],
+                            "calories": 400,
+                            "instructions": "In a bowl, mix chickpeas, avocado, and cucumber. Drizzle with lemon juice and season with salt and pepper.",
+                            "image": "https://drive.google.com/file/d/1aq1Qbd8IWVeg2ko_KaGM9hJDNLhThC84/view?usp=drive_link"
+                        },
+                        "dinner": {
+                            "title": "Shrimp Stir-Fry with Brown Rice",
+                            "ingredients": [
+                                "170 g shrimp, peeled and deveined",
+                                "150 g mixed vegetables (bell peppers, broccoli, carrots)",
+                                "1 clove garlic, minced",
+                                "15 g low-sodium soy sauce",
+                                "5 g sesame oil",
+                                "5 g grated ginger",
+                                "100 g cooked brown rice"
+                            ],
+                            "calories": 420,
+                            "instructions": "Heat sesame oil in a wok over medium-high heat. Add garlic and ginger; sauté for 30 seconds. Add shrimp and cook until pink. Add mixed vegetables and stir-fry until tender-crisp. Stir in soy sauce and cook for another minute. Serve over cooked brown rice.",
+                            "image": "https://drive.google.com/file/d/1c_25RPQvCjOhhI7aM6VQxs-hPE9XZmlJ/view?usp=drive_link"
+                        }
+                    },
+                    "water_intake": "3-4 liters"
+                }
+            }
+        },
+        "general_guidelines": {
+            "hydration": "Aim for 3-4 liters of water daily, more on workout days",
+            "sleep": "7-9 hours per night for optimal recovery"
+        }
+    }
+}
