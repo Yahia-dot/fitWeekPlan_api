@@ -184,45 +184,47 @@
                     "total_calories": 1150,
                     "meals": {
                         "breakfast": {
-                            "title": "Spinach & Egg Scramble with Raspberries",
+                            "title": "Syrian Eggs with Spinach, Labneh & Berries",
                             "ingredients": [
                                 "2 eggs",
-                                "30 g fresh spinach",
-                                "60 g raspberries",
-                                "5 g olive oil",
-                                "Salt and pepper to taste"
+                                "40 g fresh spinach",
+                                "40 g low-fat labneh",
+                                "50 g mixed berries",
+                                "3 g olive oil",
+                                "Salt and black pepper to taste"
                             ],
                             "calories": 300,
-                            "instructions": "Heat olive oil in a skillet over medium heat. Add spinach and cook until wilted. Beat eggs, pour into the skillet, and scramble with spinach. Serve with raspberries on the side.",
+                            "instructions": "Heat olive oil in a non-stick pan and wilt the spinach. Add beaten eggs, season, and scramble gently. Serve with labneh and berries on the side.",
                             "image": "https://drive.google.com/file/d/1CxMnpTJ4iRPaRnh9bCs1_ryIpm99CIb1/view?usp=drive_link"
                         },
                         "lunch": {
-                            "title": "Grilled Chicken Salad with Avocado",
+                            "title": "Shish Tawook with Fattoush & Hummus",
                             "ingredients": [
-                                "113 g grilled chicken breast",
-                                "60 g mixed greens",
-                                "75 g avocado, sliced",
-                                "40 g cherry tomatoes",
-                                "30 g balsamic vinaigrette"
+                                "120 g chicken breast",
+                                "80 g lettuce, tomato and cucumber",
+                                "20 g toasted pita",
+                                "35 g hummus",
+                                "5 g olive oil",
+                                "15 g lemon juice",
+                                "Garlic, paprika, sumac and parsley to taste"
                             ],
                             "calories": 450,
-                            "instructions": "In a bowl, combine mixed greens, cherry tomatoes, and avocado slices. Top with sliced grilled chicken and drizzle with balsamic vinaigrette.",
+                            "instructions": "Marinate chicken with lemon, garlic and spices, then grill until cooked through. Toss vegetables with sumac, parsley, olive oil and toasted pita. Serve with hummus.",
                             "image": "https://drive.google.com/file/d/1c7jdV503_7IAwka5FvdmJ3_l2slqkxNW/view?usp=drive_link"
                         },
                         "dinner": {
-                            "title": "Quinoa and Chickpea Salad",
+                            "title": "Mujaddara with Syrian Salad & Yogurt",
                             "ingredients": [
-                                "85 g cooked quinoa",
-                                "100 g canned chickpeas, rinsed and drained",
-                                "40 g diced cucumber",
-                                "40 g cherry tomatoes, halved",
-                                "30 g chopped red onion",
-                                "30 g lemon juice",
-                                "15 g olive oil",
-                                "Salt and pepper to taste"
+                                "110 g cooked lentils",
+                                "90 g cooked bulgur",
+                                "60 g onion, sliced",
+                                "5 g olive oil",
+                                "100 g cucumber and tomato salad",
+                                "70 g low-fat yogurt",
+                                "Cumin, salt and pepper to taste"
                             ],
                             "calories": 400,
-                            "instructions": "In a large bowl, combine quinoa, chickpeas, cucumber, cherry tomatoes, and red onion. In a small bowl, whisk together lemon juice, olive oil, salt, and pepper. Pour dressing over salad and toss to combine. Chill before serving.",
+                            "instructions": "Cook onion in olive oil until deeply golden. Mix lentils with cooked bulgur and cumin, then top with onion. Serve with Syrian cucumber-tomato salad and yogurt.",
                             "image": "https://drive.google.com/file/d/14j1PnUaXxRHpdtac4SqU2F6idjaBg-0-/view?usp=drive_link"
                         }
                     },
@@ -405,43 +407,46 @@
                     "total_calories": 1250,
                     "meals": {
                         "breakfast": {
-                            "title": "Protein Pancakes with Banana",
+                            "title": "Labneh, Za'atar & Egg Breakfast Plate with Pita",
                             "ingredients": [
-                                "1 banana",
-                                "2 eggs",
-                                "40 g oats",
-                                "30 g protein powder",
-                                "5 g baking powder"
+                                "70 g low-fat labneh",
+                                "2 boiled eggs",
+                                "45 g whole-wheat pita",
+                                "100 g tomato and cucumber",
+                                "3 g olive oil",
+                                "3 g za'atar"
                             ],
                             "calories": 400,
-                            "instructions": "Blend all ingredients until smooth. Pour batter onto a heated non-stick skillet, cooking pancakes until bubbles form and edges are set. Flip and cook until golden brown.",
+                            "instructions": "Spread labneh on the plate and sprinkle with za'atar and olive oil. Serve with boiled eggs, pita, tomato and cucumber.",
                             "image": "https://drive.google.com/file/d/1XlwBh1CS5FbH6dVSSWeKK23nGPIhjong/view?usp=drive_link"
                         },
                         "lunch": {
-                            "title": "Turkey and Hummus Wrap",
+                            "title": "Chicken Shawarma & Hummus Wrap",
                             "ingredients": [
-                                "1 whole wheat tortilla",
-                                "85 g sliced turkey breast",
-                                "30 g hummus",
-                                "30 g spinach leaves",
-                                "40 g shredded carrots"
+                                "1 small whole-wheat pita or flatbread (45 g)",
+                                "85 g cooked chicken breast",
+                                "25 g hummus",
+                                "40 g tomato and cucumber",
+                                "20 g pickles",
+                                "15 g yogurt-garlic sauce",
+                                "Shawarma spices to taste"
                             ],
                             "calories": 350,
-                            "instructions": "Spread hummus on the tortilla. Layer with turkey slices, spinach, and shredded carrots. Roll up tightly and slice in half.",
+                            "instructions": "Season and cook the chicken with shawarma spices. Spread hummus on the bread, add chicken, vegetables, pickles and yogurt-garlic sauce, then roll tightly.",
                             "image": "https://drive.google.com/file/d/1Jd1IHeXLtSkTYBNk-gVdC9OPi2RuUj-P/view?usp=drive_link"
                         },
                         "dinner": {
-                            "title": "Grilled Salmon with Quinoa and Steamed Broccoli",
+                            "title": "Grilled Salmon with Bulgur & Roasted Mediterranean Vegetables",
                             "ingredients": [
-                                "1 salmon fillet (170 g)",
-                                "85 g cooked quinoa",
-                                "150 g broccoli florets",
-                                "15 g lemon juice",
+                                "150 g salmon fillet",
+                                "100 g cooked bulgur",
+                                "150 g zucchini, bell pepper and eggplant",
                                 "5 g olive oil",
-                                "Salt and pepper to taste"
+                                "15 g lemon juice",
+                                "Garlic, parsley, salt and pepper to taste"
                             ],
                             "calories": 500,
-                            "instructions": "Preheat grill to medium-high heat. Season salmon with lemon juice, salt, and pepper. Grill salmon for 4-5 minutes on each side until cooked through. Steam broccoli until tender. Serve salmon with quinoa and steamed broccoli, drizzled with olive oil.",
+                            "instructions": "Season salmon with lemon, garlic, salt and pepper and grill until cooked. Roast the vegetables with olive oil. Serve with cooked bulgur and parsley.",
                             "image": "https://drive.google.com/file/d/1GRSUsKpKP3YBEChdUO_HPpNctbaKNLNA/view?usp=drive_link"
                         }
                     },
@@ -644,48 +649,45 @@
                     "total_calories": 1120,
                     "meals": {
                         "breakfast": {
-                            "title": "Chia Seed Smoothie with Berries",
+                            "title": "Greek/Syrian Yogurt with Berries, Honey & Walnuts",
                             "ingredients": [
-                                "240 g almond milk",
-                                "60 g mixed berries",
-                                "15 g chia seeds",
-                                "30 g vanilla protein powder",
-                                "5 g honey"
+                                "170 g low-fat Greek-style yogurt",
+                                "70 g mixed berries",
+                                "8 g walnuts",
+                                "7 g honey",
+                                "Cinnamon to taste"
                             ],
                             "calories": 250,
-                            "instructions": "Combine all ingredients in a blender and blend until smooth. Serve immediately.",
+                            "instructions": "Add yogurt to a bowl and top with berries, chopped walnuts, honey and cinnamon.",
                             "image": "https://drive.google.com/file/d/1Ab2Xnp1OgpGq6EfW2tWeon8JFom6CrNQ/view?usp=drive_link"
                         },
                         "lunch": {
-                            "title": "Quinoa and Black Bean Bowl",
+                            "title": "Bulgur & Chickpea Bowl with Tahini-Lemon Dressing",
                             "ingredients": [
-                                "85 g cooked quinoa",
-                                "120 g black beans",
-                                "40 g corn kernels",
-                                "40 g diced bell peppers",
-                                "30 g lime juice",
-                                "15 g chopped cilantro"
+                                "100 g cooked bulgur",
+                                "100 g cooked chickpeas",
+                                "100 g cucumber, tomato and parsley",
+                                "12 g tahini",
+                                "20 g lemon juice",
+                                "2 g olive oil",
+                                "Salt and cumin to taste"
                             ],
                             "calories": 400,
-                            "instructions": "In a bowl, mix cooked quinoa, black beans, corn, and bell peppers. Drizzle with lime juice and sprinkle with chopped cilantro.",
+                            "instructions": "Combine bulgur, chickpeas and chopped vegetables. Whisk tahini with lemon juice and a little water, then drizzle over the bowl and season.",
                             "image": "https://drive.google.com/file/d/18uy8axLHh4OWYn5JOF8vLhqmGvDxwdkT/view?usp=drive_link"
                         },
                         "dinner": {
-                            "title": "Turkey Bolognese with Whole Wheat Spaghetti",
+                            "title": "Lean Kofta with Tomato Sauce & Bulgur",
                             "ingredients": [
-                                "113 g ground turkey",
-                                "120 g marinara sauce",
-                                "120 g diced tomatoes",
-                                "40 g chopped onion",
-                                "1 clove garlic, minced",
-                                "5 g dried oregano",
-                                "5 g dried basil",
-                                "100 g cooked whole wheat spaghetti",
+                                "130 g lean ground beef",
+                                "120 g tomato sauce",
+                                "120 g cooked bulgur",
+                                "40 g onion",
                                 "5 g olive oil",
-                                "Salt and pepper to taste"
+                                "Parsley, allspice, cumin, salt and pepper to taste"
                             ],
                             "calories": 480,
-                            "instructions": "Heat olive oil in a skillet over medium heat. Add onion and garlic; sauté until translucent. Add ground turkey and cook until browned. Stir in marinara sauce, diced tomatoes, oregano, basil, salt, and pepper. Simmer for 15 minutes. Serve over cooked whole wheat spaghetti.",
+                            "instructions": "Mix beef with onion, parsley and spices and shape into kofta. Grill or bake until cooked. Warm tomato sauce separately and serve kofta with sauce and bulgur.",
                             "image": "https://drive.google.com/file/d/107acCKxuEyzMJVM0Htby4-O1YXe7DOpX/view?usp=drive_link"
                         }
                     },
@@ -872,47 +874,47 @@
                     "total_calories": 1090,
                     "meals": {
                         "breakfast": {
-                            "title": "Oatmeal with Almond Butter and Banana",
+                            "title": "Ful Medames with Egg, Tomato & Pita",
                             "ingredients": [
-                                "40 g rolled oats",
-                                "240 g water or milk",
-                                "15 g almond butter",
-                                "½ banana, sliced",
-                                "5 g cinnamon"
+                                "120 g cooked fava beans",
+                                "1 boiled egg",
+                                "35 g whole-wheat pita",
+                                "80 g tomato",
+                                "4 g olive oil",
+                                "15 g lemon juice",
+                                "Garlic, cumin and parsley to taste"
                             ],
                             "calories": 350,
-                            "instructions": "Cook oats with water or milk according to package instructions. Stir in almond butter and cinnamon. Top with banana slices.",
+                            "instructions": "Warm and lightly mash the fava beans with lemon, garlic and cumin. Drizzle with olive oil and serve with boiled egg, tomato and pita.",
                             "image": "https://drive.google.com/file/d/1Amjxx-CI_UDDXaUsQx7wyM_uwdrcawF2/view?usp=drive_link"
                         },
                         "lunch": {
-                            "title": "Egg Salad Sandwich on Whole Grain Bread",
+                            "title": "Egg, Labneh & Vegetable Pita Sandwich",
                             "ingredients": [
-                                "2 slices whole grain bread",
-                                "2 hard-boiled eggs, chopped",
-                                "15 g light mayonnaise",
-                                "5 g mustard",
-                                "Salt and pepper to taste"
+                                "1 small whole-wheat pita (50 g)",
+                                "1 boiled egg",
+                                "50 g low-fat labneh",
+                                "80 g tomato and cucumber",
+                                "20 g lettuce",
+                                "3 g za'atar"
                             ],
                             "calories": 350,
-                            "instructions": "In a bowl, combine chopped eggs, mayonnaise, mustard, salt, and pepper. Spread the mixture between the bread slices.",
+                            "instructions": "Open the pita and spread with labneh. Add sliced egg, vegetables and lettuce, sprinkle with za'atar, then fold and serve.",
                             "image": "https://drive.google.com/file/d/1DYevbtohXD9gfvuiU6LdYj2OaUzW04WG/view?usp=drive_link"
                         },
                         "dinner": {
-                            "title": "Chickpea and Spinach Curry",
+                            "title": "Yakhnet Hummus - Syrian Chickpea & Spinach Stew with Rice",
                             "ingredients": [
-                                "100 g canned chickpeas, rinsed and drained",
-                                "30 g fresh spinach leaves",
-                                "120 g diced tomatoes",
-                                "40 g chopped onion",
-                                "1 clove garlic, minced",
-                                "5 g curry powder",
-                                "5 g ground cumin",
-                                "5 g ground turmeric",
-                                "5 g olive oil",
-                                "Salt and pepper to taste"
+                                "110 g cooked chickpeas",
+                                "80 g cooked basmati rice",
+                                "80 g spinach",
+                                "120 g tomatoes",
+                                "40 g onion",
+                                "4 g olive oil",
+                                "Garlic, cumin, coriander, salt and pepper to taste"
                             ],
                             "calories": 390,
-                            "instructions": "Heat olive oil in a skillet over medium heat. Add onion and garlic; sauté until translucent. Stir in curry powder, cumin, and turmeric; cook for 1 minute. Add chickpeas and diced tomatoes; simmer for 10 minutes. Add spinach and cook until wilted. Season with salt and pepper.",
+                            "instructions": "Sauté onion and garlic in olive oil. Add tomatoes, chickpeas and spices and simmer. Stir in spinach until wilted and serve with rice.",
                             "image": "https://drive.google.com/file/d/1li7cDpouZKLyjVFEFTw0B_W3AjPpKqGs/view?usp=drive_link"
                         }
                     },
@@ -927,45 +929,46 @@
                     "total_calories": 1120,
                     "meals": {
                         "breakfast": {
-                            "title": "Peanut Butter Banana Toast",
+                            "title": "Labneh & Banana Pita with Tahini and Honey",
                             "ingredients": [
-                                "1 slice whole-grain bread",
-                                "15 g peanut butter",
-                                "½ banana, sliced",
-                                "5 g honey",
-                                "Sprinkle of cinnamon"
+                                "40 g whole-wheat pita",
+                                "50 g low-fat labneh",
+                                "70 g banana, sliced",
+                                "8 g tahini",
+                                "6 g honey",
+                                "Cinnamon to taste"
                             ],
                             "calories": 320,
-                            "instructions": "Toast the bread slice. Spread peanut butter, layer banana slices, drizzle honey, and sprinkle cinnamon on top.",
+                            "instructions": "Spread labneh over warm pita. Add banana slices, drizzle with tahini and honey, and finish with cinnamon.",
                             "image": "https://drive.google.com/file/d/1Otb8ixKyarn8lTwDkNcr73HD29jbNB_I/view?usp=drive_link"
                         },
                         "lunch": {
-                            "title": "Chicken & Veggie Stir-Fry",
+                            "title": "Shish Tawook with Grilled Vegetables & Garlic Yogurt",
                             "ingredients": [
-                                "113 g chicken breast, sliced",
-                                "150 g mixed vegetables (broccoli, bell peppers, snow peas)",
-                                "15 g soy sauce",
-                                "5 g sesame oil",
-                                "1 clove garlic, minced",
-                                "100 g cooked brown rice"
+                                "120 g chicken breast",
+                                "180 g zucchini, bell pepper and onion",
+                                "60 g low-fat yogurt",
+                                "3 g olive oil",
+                                "15 g lemon juice",
+                                "Garlic, paprika, oregano, salt and pepper to taste"
                             ],
                             "calories": 350,
-                            "instructions": "In a skillet, heat sesame oil and sauté garlic. Add chicken and cook until browned. Stir in vegetables and soy sauce, cooking for 5-7 minutes. Serve over cooked brown rice.",
+                            "instructions": "Marinate chicken with lemon, garlic and spices, then grill with the vegetables. Mix yogurt with garlic and serve as a sauce.",
                             "image": "https://drive.google.com/file/d/1xwDUpQpCRAwqC4EEfj23pql834kJyYrh/view?usp=drive_link"
                         },
                         "dinner": {
-                            "title": "Spinach, Tomato & Feta Cheese Stuffed Chicken Breast with Brown Rice",
+                            "title": "Stuffed Chicken with Spinach & Feta + Bulgur",
                             "ingredients": [
-                                "1 boneless, skinless chicken breast",
-                                "15 g fresh spinach, chopped",
-                                "40 g sun-dried tomatoes, chopped",
-                                "40 g feta cheese, crumbled",
-                                "100 g cooked brown rice",
-                                "5 g olive oil",
-                                "Salt and pepper to taste"
+                                "130 g chicken breast",
+                                "40 g spinach",
+                                "30 g feta cheese",
+                                "120 g cooked bulgur",
+                                "60 g tomato",
+                                "4 g olive oil",
+                                "Garlic, oregano, salt and pepper to taste"
                             ],
                             "calories": 450,
-                            "instructions": "Preheat oven to 375°F (190°C). Slice the chicken breast horizontally to create a pocket. In a bowl, mix spinach, sun-dried tomatoes, and feta cheese. Stuff the mixture into the chicken breast and secure with toothpicks. Season with salt and pepper. Heat olive oil in a skillet over medium heat and sear the chicken for 2-3 minutes on each side. Transfer to a baking dish and bake for 20-25 minutes until cooked through. Serve with cooked brown rice.",
+                            "instructions": "Cut a pocket in the chicken and fill with spinach and feta. Season and bake or pan-sear until cooked through. Serve with bulgur and tomato.",
                             "image": "https://drive.google.com/file/d/1LW34OuuJr6oDa-bxkkaPQ524_MGAs8sV/view?usp=drive_link"
                         }
                     },
@@ -980,44 +983,46 @@
                     "total_calories": 1050,
                     "meals": {
                         "breakfast": {
-                            "title": "Avocado Toast with Burrata",
+                            "title": "Foul, Labneh & Vegetable Breakfast Plate with Pita",
                             "ingredients": [
-                                "1 slice whole-grain bread",
-                                "75 g avocado, sliced",
-                                "28 g burrata cheese",
-                                "Salt and pepper to taste",
-                                "Optional: cherry tomatoes, arugula"
+                                "90 g cooked fava beans",
+                                "45 g low-fat labneh",
+                                "35 g whole-wheat pita",
+                                "100 g tomato and cucumber",
+                                "3 g olive oil",
+                                "15 g lemon juice",
+                                "Cumin and parsley to taste"
                             ],
                             "calories": 350,
-                            "instructions": "Toast the bread slice. Layer with avocado slices and burrata cheese. Season with salt and pepper. Top with cherry tomatoes and arugula if desired.",
+                            "instructions": "Season warm fava beans with lemon and cumin. Serve alongside labneh, pita, tomato and cucumber, finished with olive oil and parsley.",
                             "image": "https://drive.google.com/file/d/1qp_WL0XwjI_3EKTIkZcZryoyCnKnzuY-/view?usp=drive_link"
                         },
                         "lunch": {
-                            "title": "Vegetable and Hummus Wrap",
+                            "title": "Falafel & Hummus Pita with Vegetables",
                             "ingredients": [
-                                "1 whole wheat tortilla",
-                                "30 g hummus",
-                                "60 g shredded carrots",
-                                "40 g diced cucumber",
-                                "40 g bell peppers, sliced",
-                                "15 g spinach leaves"
+                                "2 small baked falafel (about 50 g)",
+                                "35 g whole-wheat pita",
+                                "25 g hummus",
+                                "80 g tomato, cucumber and lettuce",
+                                "10 g tahini-lemon sauce"
                             ],
                             "calories": 300,
-                            "instructions": "Spread hummus on the tortilla. Layer with carrots, cucumber, bell peppers, and spinach leaves. Roll up and slice.",
+                            "instructions": "Warm the pita and fill with baked falafel, hummus and vegetables. Drizzle lightly with tahini-lemon sauce.",
                             "image": "https://drive.google.com/file/d/1CKzDDlW7t0-12wE6S5ekc6C5KOtlDTbj/view?usp=drive_link"
                         },
                         "dinner": {
-                            "title": "Tofu and Vegetable Stir-Fry with Brown Rice",
+                            "title": "Syrian Vegetable Maqluba with Yogurt",
                             "ingredients": [
-                                "113 g firm tofu, cubed",
-                                "150 g mixed vegetables (broccoli, bell peppers, snap peas)",
-                                "1 clove garlic, minced",
-                                "15 g low-sodium soy sauce",
-                                "5 g sesame oil",
-                                "100 g cooked brown rice"
+                                "120 g cooked basmati rice",
+                                "80 g eggplant",
+                                "70 g cauliflower",
+                                "50 g chickpeas",
+                                "5 g olive oil",
+                                "80 g low-fat yogurt",
+                                "Allspice, cinnamon, cumin, salt and pepper to taste"
                             ],
                             "calories": 400,
-                            "instructions": "Heat sesame oil in a skillet over medium-high heat. Add garlic and tofu; cook until tofu is golden brown. Add mixed vegetables and stir-fry until tender-crisp. Stir in soy sauce and cook for another minute. Serve over cooked brown rice.",
+                            "instructions": "Roast the eggplant and cauliflower with a little olive oil. Layer with chickpeas and spiced rice, heat together, then invert onto a plate in traditional maqluba style. Serve with yogurt.",
                             "image": "https://drive.google.com/file/d/1DR5VrWUIw4cG-15Btah-WxT8R_huijcm/view?usp=drive_link"
                         }
                     },
@@ -1032,42 +1037,46 @@
                     "total_calories": 1120,
                     "meals": {
                         "breakfast": {
-                            "title": "Cottage Cheese with Pineapple",
+                            "title": "Labneh with Fruit, Honey & Pistachios",
                             "ingredients": [
-                                "240 g low-fat cottage cheese",
-                                "120 g pineapple chunks",
-                                "15 g chia seeds"
+                                "120 g low-fat labneh",
+                                "100 g mixed fresh fruit",
+                                "10 g pistachios",
+                                "8 g honey"
                             ],
                             "calories": 300,
-                            "instructions": "In a bowl, combine cottage cheese, pineapple chunks, and chia seeds. Mix well and serve.",
+                            "instructions": "Spoon labneh into a bowl or plate and top with fresh fruit, chopped pistachios and honey.",
                             "image": "https://drive.google.com/file/d/1ukaRU4S8V_PkeBRw6gMIdRCPFkI_RBxw/view?usp=drive_link"
                         },
                         "lunch": {
-                            "title": "Chickpea and Avocado Salad",
+                            "title": "Fattoush with Chickpeas, Hummus & Pita",
                             "ingredients": [
-                                "200 g canned chickpeas, rinsed",
-                                "75 g avocado, diced",
-                                "40 g diced cucumber",
-                                "30 g lemon juice",
-                                "Salt and pepper to taste"
+                                "120 g cooked chickpeas",
+                                "120 g lettuce, tomato, cucumber and radish",
+                                "30 g hummus",
+                                "20 g toasted pita",
+                                "4 g olive oil",
+                                "20 g lemon juice",
+                                "Sumac, mint and parsley to taste"
                             ],
                             "calories": 400,
-                            "instructions": "In a bowl, mix chickpeas, avocado, and cucumber. Drizzle with lemon juice and season with salt and pepper.",
+                            "instructions": "Toss vegetables with lemon, olive oil, sumac, mint and parsley. Add chickpeas and toasted pita and serve with hummus.",
                             "image": "https://drive.google.com/file/d/1aq1Qbd8IWVeg2ko_KaGM9hJDNLhThC84/view?usp=drive_link"
                         },
                         "dinner": {
-                            "title": "Shrimp Stir-Fry with Brown Rice",
+                            "title": "Sayadieh-Style Fish with Spiced Rice & Tahini Salad",
                             "ingredients": [
-                                "170 g shrimp, peeled and deveined",
-                                "150 g mixed vegetables (bell peppers, broccoli, carrots)",
-                                "1 clove garlic, minced",
-                                "15 g low-sodium soy sauce",
-                                "5 g sesame oil",
-                                "5 g grated ginger",
-                                "100 g cooked brown rice"
+                                "140 g white fish fillet",
+                                "120 g cooked basmati rice",
+                                "50 g onion",
+                                "8 g tahini",
+                                "80 g cucumber and tomato",
+                                "4 g olive oil",
+                                "15 g lemon juice",
+                                "Cumin, coriander, cinnamon, salt and pepper to taste"
                             ],
                             "calories": 420,
-                            "instructions": "Heat sesame oil in a wok over medium-high heat. Add garlic and ginger; sauté for 30 seconds. Add shrimp and cook until pink. Add mixed vegetables and stir-fry until tender-crisp. Stir in soy sauce and cook for another minute. Serve over cooked brown rice.",
+                            "instructions": "Season and grill or bake the fish. Cook onion until golden and mix with warm rice and sayadieh-style spices. Thin tahini with lemon and water and toss with cucumber and tomato. Serve together.",
                             "image": "https://drive.google.com/file/d/1c_25RPQvCjOhhI7aM6VQxs-hPE9XZmlJ/view?usp=drive_link"
                         }
                     },
