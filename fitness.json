@@ -135,7 +135,8 @@
           "fat_g": 54,
           "meals": {
             "breakfast": {
-              "title": "5-Minute Post-Workout Berry Banana Protein Smoothie",
+              "title": "Berry Banana Smoothie",
+              "image": "https://drive.google.com/file/d/1yOQQ_gXnpR0YZyk4jPu5DDvKWLjxMrUb/view?usp=drive_link",
               "meal_prep": "Measure oats and protein powder the night before. Keep frozen fruit ready.",
               "ingredients": [
                 "30 g whey protein",
@@ -152,7 +153,8 @@
               "prep_time": "5 minutes"
             },
             "lunch": {
-              "title": "Meal-Prep Chicken Shawarma, Rice & Vegetables",
+              "title": "Chicken Shawarma & Rice",
+              "image": "https://drive.google.com/file/d/1RBQ8aDiyrtmQcpFrsG6F2pDSTNDLdK3L/view?usp=drive_link",
               "meal_prep": "Cook on Sunday and portion into lunch boxes.",
               "ingredients": [
                 "170 g cooked chicken breast with shawarma spices",
@@ -170,6 +172,7 @@
             },
             "snack": {
               "title": "Skyr & Apple",
+              "image": "https://drive.google.com/file/d/16mCmgy4fd8_z2s4WN5nUfGSXVv5FERzb/view?usp=drive_link",
               "ingredients": [
                 "250 g plain skyr",
                 "1 medium apple"
@@ -182,7 +185,8 @@
               "prep_time": "1 minute"
             },
             "dinner": {
-              "title": "Quick Chicken Hummus Pita",
+              "title": "Chicken Hummus Pita",
+              "image": "https://drive.google.com/file/d/1Cnrll0wWaWXi-XEnk2o2Ktc8JF3ZKO-m/view?usp=drive_link",
               "ingredients": [
                 "1 large whole-wheat pita (about 70 g)",
                 "130 g pre-cooked chicken breast",
@@ -285,7 +289,8 @@
           "fat_g": 54,
           "meals": {
             "breakfast": {
-              "title": "Fast Turkey, Labneh & Egg Pita",
+              "title": "Turkey & Egg Pita",
+              "image": "https://drive.google.com/file/d/1lMuEy9mJyh3hsdkIbb2yCM0tQqin_xoO/view?usp=drive_link",
               "meal_prep": "Boil eggs in batches on Sunday and assemble in the morning or the night before.",
               "ingredients": [
                 "1 whole-wheat pita (about 65 g)",
@@ -303,7 +308,8 @@
               "prep_time": "5 minutes"
             },
             "lunch": {
-              "title": "Meal-Prep Kofta, Bulgur & Roasted Vegetables",
+              "title": "Kofta & Bulgur",
+              "image": "https://drive.google.com/file/d/1cuWY6Wc8BQhurM4uvYh8SqKxCpybIr3b/view?usp=drive_link",
               "meal_prep": "Cook on Sunday. Refrigerate early-week portions and freeze later portions.",
               "ingredients": [
                 "170 g cooked lean beef kofta",
@@ -321,6 +327,7 @@
             },
             "snack": {
               "title": "Protein Shake & Banana",
+              "image": "https://drive.google.com/file/d/1HsPFq5lxCR5nLkV96w6eiidQyzhumYwM/view?usp=drive_link",
               "ingredients": [
                 "30 g whey protein mixed with water",
                 "1 medium banana"
@@ -333,7 +340,8 @@
               "prep_time": "2 minutes"
             },
             "dinner": {
-              "title": "10-Minute Tuna Labneh Wrap",
+              "title": "Tuna Labneh Wrap",
+              "image": "https://drive.google.com/file/d/1miaqyH1alRrrlLqhpdLwixdleelPw04F/view?usp=drive_link",
               "ingredients": [
                 "1 large whole-wheat wrap (about 70 g)",
                 "1 can tuna in water, drained (about 130 g)",
@@ -370,7 +378,8 @@
           "fat_g": 52,
           "meals": {
             "breakfast": {
-              "title": "Overnight Protein Oats",
+              "title": "Protein Overnight Oats",
+              "image": "https://drive.google.com/file/d/1HxAYZNZpcUNu_LF2SrQg1E664lSBMydh/view?usp=drive_link",
               "meal_prep": "Prepare in a jar the night before.",
               "ingredients": [
                 "50 g oats",
@@ -388,7 +397,8 @@
               "prep_time": "3 minutes the night before"
             },
             "lunch": {
-              "title": "Meal-Prep Chicken Shawarma, Rice & Vegetables",
+              "title": "Chicken Shawarma & Rice",
+              "image": "https://drive.google.com/file/d/1RBQ8aDiyrtmQcpFrsG6F2pDSTNDLdK3L/view?usp=drive_link",
               "meal_prep": "Use a Sunday-prepared portion.",
               "ingredients": [
                 "170 g cooked chicken breast with shawarma spices",
@@ -406,6 +416,7 @@
             },
             "snack": {
               "title": "Skyr & Berries",
+              "image": "https://drive.google.com/file/d/1wzrSWE5zWxrfOZwBMhBt2rcRiNasBK_2/view?usp=drive_link",
               "ingredients": [
                 "250 g plain skyr",
                 "100 g berries"
@@ -418,7 +429,8 @@
               "prep_time": "1 minute"
             },
             "dinner": {
-              "title": "Quick Eggs, Labneh & Pita",
+              "title": "Eggs & Labneh Pita",
+              "image": "https://drive.google.com/file/d/12cNiUKTd1pl3CHAUT5o-lXoXjipk3AUz/view?usp=drive_link",
               "ingredients": [
                 "3 eggs",
                 "60 g low-fat labneh",
@@ -532,7 +544,8 @@
           "fat_g": 55,
           "meals": {
             "breakfast": {
-              "title": "5-Minute Banana Cinnamon Protein Smoothie",
+              "title": "Banana Cinnamon Smoothie",
+              "image": "https://drive.google.com/file/d/1eZQK0lbkJ-X3uMlB0uiUSl88o7IpnRGw/view?usp=drive_link",
               "meal_prep": "Keep all ingredients together and ready the night before.",
               "ingredients": [
                 "30 g whey protein",
@@ -550,7 +563,8 @@
               "prep_time": "5 minutes"
             },
             "lunch": {
-              "title": "Meal-Prep Kofta, Bulgur & Roasted Vegetables",
+              "title": "Kofta & Bulgur",
+              "image": "https://drive.google.com/file/d/1cuWY6Wc8BQhurM4uvYh8SqKxCpybIr3b/view?usp=drive_link",
               "meal_prep": "Thaw a frozen Sunday portion in the refrigerator Wednesday night if needed.",
               "ingredients": [
                 "170 g cooked lean beef kofta",
@@ -568,6 +582,7 @@
             },
             "snack": {
               "title": "Protein Pudding & Fruit",
+              "image": "https://drive.google.com/file/d/1CPnubA3azinZXN2WbDCvD0_sAY6CpCGf/view?usp=drive_link",
               "ingredients": [
                 "1 high-protein pudding or skyr providing about 20-25 g protein",
                 "1 orange or apple"
@@ -580,7 +595,8 @@
               "prep_time": "1 minute"
             },
             "dinner": {
-              "title": "Fast Chicken Shawarma Bowl",
+              "title": "Chicken Shawarma Bowl",
+              "image": "https://drive.google.com/file/d/1AoGyF9OB0XpC-B3diVCsiERnWopHocnO/view?usp=drive_link",
               "ingredients": [
                 "140 g pre-cooked chicken breast",
                 "150 g microwave or pre-cooked rice",
@@ -693,7 +709,8 @@
           "fat_g": 54,
           "meals": {
             "breakfast": {
-              "title": "Fast Chicken & Labneh Breakfast Sandwich",
+              "title": "Chicken Labneh Sandwich",
+              "image": "https://drive.google.com/file/d/1NTg6YTizZ6f1nyYwnQL7BmRfh2ZWRf3s/view?usp=drive_link",
               "meal_prep": "Use Sunday-cooked chicken. Assemble the night before if desired.",
               "ingredients": [
                 "2 slices wholegrain bread",
@@ -710,7 +727,8 @@
               "prep_time": "5 minutes"
             },
             "lunch": {
-              "title": "Meal-Prep Chicken Shawarma, Rice & Vegetables",
+              "title": "Chicken Shawarma & Rice",
+              "image": "https://drive.google.com/file/d/1RBQ8aDiyrtmQcpFrsG6F2pDSTNDLdK3L/view?usp=drive_link",
               "meal_prep": "Use a frozen portion moved to the refrigerator Thursday night.",
               "ingredients": [
                 "170 g cooked chicken breast with shawarma spices",
@@ -728,6 +746,7 @@
             },
             "snack": {
               "title": "Skyr, Honey & Berries",
+              "image": "https://drive.google.com/file/d/1gPmDpjzQHcOvDPPEAFOx3tLsiF0thQdv/view?usp=drive_link",
               "ingredients": [
                 "250 g plain skyr",
                 "100 g berries",
@@ -741,7 +760,8 @@
               "prep_time": "1 minute"
             },
             "dinner": {
-              "title": "10-Minute Salmon, Rice & Vegetables",
+              "title": "Salmon & Rice",
+              "image": "https://drive.google.com/file/d/18LE6nr-74JiP5cxvaUgV9mycZsyq96uz/view?usp=drive_link",
               "ingredients": [
                 "150 g salmon fillet",
                 "150 g microwave or pre-cooked rice",
@@ -776,7 +796,8 @@
           "fat_g": 57,
           "meals": {
             "breakfast": {
-              "title": "Weekend Eggs, Labneh & Pita",
+              "title": "Eggs & Labneh Pita",
+              "image": "https://drive.google.com/file/d/12cNiUKTd1pl3CHAUT5o-lXoXjipk3AUz/view?usp=drive_link",
               "ingredients": [
                 "3 eggs",
                 "70 g low-fat labneh",
@@ -792,7 +813,8 @@
               "prep_time": "10-15 minutes"
             },
             "lunch": {
-              "title": "Quick Chicken Hummus Bowl",
+              "title": "Chicken Hummus Bowl",
+              "image": "https://drive.google.com/file/d/1jGqy196QkQ5UoX2tc_KiHyE-FsiSKTXL/view?usp=drive_link",
               "ingredients": [
                 "160 g cooked chicken breast",
                 "160 g cooked rice or bulgur",
@@ -809,6 +831,7 @@
             },
             "snack": {
               "title": "Protein Shake & Fruit",
+              "image": "https://drive.google.com/file/d/1LZhI_tD1YJVZQ6gmiKlYZZ7M8inCjHAA/view?usp=drive_link",
               "ingredients": [
                 "30 g whey protein",
                 "1 piece of fruit"
@@ -821,7 +844,8 @@
               "prep_time": "2 minutes"
             },
             "dinner": {
-              "title": "Fast Tuna Pita Plate",
+              "title": "Tuna Pita Plate",
+              "image": "https://drive.google.com/file/d/1NLFiyviD9vRB5iJf-qCe36_ympJjju6V/view?usp=drive_link",
               "ingredients": [
                 "1 whole-wheat pita (about 65 g)",
                 "1 can tuna in water, drained (about 130 g)",
@@ -856,7 +880,8 @@
           "fat_g": 55,
           "meals": {
             "breakfast": {
-              "title": "Labneh, Fruit & Protein Yogurt Bowl",
+              "title": "Labneh & Yogurt Bowl",
+              "image": "https://drive.google.com/file/d/1cjlbD2R6ONBPNiqDxoD0rOPTAbowy6cm/view?usp=drive_link",
               "ingredients": [
                 "150 g low-fat labneh",
                 "200 g skyr",
@@ -872,7 +897,8 @@
               "prep_time": "5 minutes"
             },
             "lunch": {
-              "title": "Fresh Shish Tawook, Bulgur & Salad",
+              "title": "Shish Tawook & Bulgur",
+              "image": "https://drive.google.com/file/d/14JUXHtxaLw92sh5duxx6-QT3e8dAwRXQ/view?usp=drive_link",
               "ingredients": [
                 "180 g chicken breast",
                 "200 g cooked bulgur",
@@ -889,6 +915,7 @@
             },
             "snack": {
               "title": "Skyr & Banana",
+              "image": "https://drive.google.com/file/d/1RFbXZoADUMpV1xFKb9VE1Xl9n5O_yDpe/view?usp=drive_link",
               "ingredients": [
                 "200 g skyr",
                 "1 banana"
@@ -901,7 +928,8 @@
               "prep_time": "1 minute"
             },
             "dinner": {
-              "title": "Easy Kofta Wrap",
+              "title": "Kofta Wrap",
+              "image": "https://drive.google.com/file/d/1Zb3fItdg0C7tjmdvejQoDSbHQ3HKQWcp/view?usp=drive_link",
               "ingredients": [
                 "140 g cooked lean kofta",
                 "1 large whole-wheat wrap",
